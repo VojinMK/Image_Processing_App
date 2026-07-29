@@ -1,4 +1,3 @@
-````markdown
 # MATLAB Image Processing App
 
 A simple image processing application built with **MATLAB App Designer**.
@@ -88,4 +87,3 @@ This project was developed as part of an **Image Processing course**.
 The goal was to demonstrate basic image processing techniques through a simple graphical user interface created with MATLAB App Designer.
 
 ---
-````
